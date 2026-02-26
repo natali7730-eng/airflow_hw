@@ -1,0 +1,18 @@
+{"timestamp":"2026-02-26T15:44:14.825342Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-02-26T15:44:14.828927Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-02-26T15:44:19.936640Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-02-26T15:44:19.937824Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-02-26T15:44:19.938807Z","level":"info","event":"Current task name:pipeline","logger":"task.stdout"}
+{"timestamp":"2026-02-26T15:44:19.939478Z","level":"info","event":"Dag name:car_price_pipeline","logger":"task.stdout"}
+{"timestamp":"2026-02-26T15:44:19.964893Z","level":"info","event":"Reading dataset...","logger":"root","filename":"pipeline.py","lineno":88}
+{"timestamp":"2026-02-26T15:45:10.187564Z","level":"info","event":"model: LogisticRegression, acc_mean: 0.7773, acc_std: 0.0075","logger":"root","filename":"pipeline.py","lineno":137}
+{"timestamp":"2026-02-26T15:45:40.472298Z","level":"info","event":"model: RandomForestClassifier, acc_mean: 0.7769, acc_std: 0.0026","logger":"root","filename":"pipeline.py","lineno":137}
+{"timestamp":"2026-02-26T15:45:54.123121Z","level":"info","event":"model: SVC, acc_mean: 0.7871, acc_std: 0.0042","logger":"root","filename":"pipeline.py","lineno":137}
+{"timestamp":"2026-02-26T15:45:54.123582Z","level":"info","event":"Best model: SVC, accuracy: 0.7871","logger":"root","filename":"pipeline.py","lineno":147}
+{"timestamp":"2026-02-26T15:45:54.123667Z","level":"info","event":"Training best model on full dataset...","logger":"root","filename":"pipeline.py","lineno":152}
+{"timestamp":"2026-02-26T15:45:58.806506Z","level":"info","event":"Model saved to /opt/airflow/data/models/cars_pipe_202602261545.pkl","logger":"root","filename":"pipeline.py","lineno":169}
+{"timestamp":"2026-02-26T15:46:05.966930Z","level":"info","event":"Predictions saved to /opt/airflow/data/predictions.csv","logger":"root","filename":"pipeline.py","lineno":181}
+{"timestamp":"2026-02-26T15:46:05.977165Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-02-26T15:46:06.145261Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-02-26T15:46:06.145952Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-02-26T15:46:06.149252Z","level":"info","event":"Task operator:<Task(PythonOperator): pipeline>","logger":"task.stdout"}

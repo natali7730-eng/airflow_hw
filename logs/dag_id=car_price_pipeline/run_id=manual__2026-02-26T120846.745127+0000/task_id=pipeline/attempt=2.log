@@ -1,0 +1,9 @@
+{"timestamp":"2026-02-26T12:11:39.571199Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-02-26T12:11:39.578906Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-02-26T12:11:41.758508Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-02-26T12:11:41.759665Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-02-26T12:11:41.760472Z","level":"info","event":"Current task name:pipeline","logger":"task.stdout"}
+{"timestamp":"2026-02-26T12:11:41.760971Z","level":"info","event":"Dag name:car_price_pipeline","logger":"task.stdout"}
+{"timestamp":"2026-02-26T12:11:41.766050Z","level":"info","event":"Reading dataset...","logger":"root","filename":"pipeline.py","lineno":95}
+{"timestamp":"2026-02-26T12:13:46.566150Z","level":"info","event":"model: LogisticRegression, acc_mean: 0.7773, acc_std: 0.0075","logger":"root","filename":"pipeline.py","lineno":144}
+{"timestamp":"2026-02-26T13:23:08.915554Z","level":"info","event":"model: RandomForestClassifier, acc_mean: 0.7781, acc_std: 0.0052","logger":"root","filename":"pipeline.py","lineno":144}
